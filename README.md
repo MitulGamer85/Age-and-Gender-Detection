@@ -69,7 +69,7 @@ The report describes a CNN for binary classification using convolutional, dropou
 
 ## Results and evaluation
 
-The original project report includes a normalized confusion matrix for age-group classification and training/test loss and accuracy curves for both tasks. The figures below are reproduced from that report; they are not newly generated benchmark results.
+The report includes a normalized confusion matrix for age-group classification and training/test loss and accuracy curves for both tasks. The figures below are reproduced from that report; they are not newly generated benchmark results.
 
 ### Age-group confusion matrix
 
